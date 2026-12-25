@@ -47,7 +47,7 @@ dev = [
 ]
 docs = ["pdoc>=14"]
 # Reference engines used only to (re)generate tests/reference/fixtures offline -- never needed by CI.
-reference = ["QuantLib==1.44"]
+reference = ["QuantLib==1.44.1"]
 
 [project.urls]
 Homepage = "https://github.com/AMonten/fixed-income-lab"
